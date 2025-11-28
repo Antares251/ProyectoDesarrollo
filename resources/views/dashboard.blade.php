@@ -6,24 +6,24 @@
     </x-slot>
 
     <style>
-        /* Variables de Diseño */
+
         :root {
-            --primary: #2563eb; /* Azul Profesional */
+            --primary: #2563eb; 
             --bg-light: #f9fafb;
             --border: #e5e7eb;
             --text-main: #111827;
             --text-sub: #6b7280;
         }
 
-        /* Layout Principal */
+
         .app-container {
             display: flex;
             flex-direction: column;
-            height: calc(100vh - 65px); /* Resta el header */
+            height: calc(100vh - 65px); 
             background-color: var(--bg-light);
         }
 
-        /* Barra Lateral (Formulario) */
+
         .sidebar {
             width: 100%;
             background: white;
@@ -36,14 +36,14 @@
             z-index: 10;
         }
 
-        /* Mapa */
+
         .map-container {
             flex-grow: 1;
             position: relative;
             z-index: 0;
         }
 
-        /* Media Query: Escritorio (Pantallas grandes) */
+
         @media (min-width: 768px) {
             .app-container { flex-direction: row; }
             .sidebar { 
@@ -55,7 +55,6 @@
             }
         }
 
-        /* Componentes */
         h3 { font-size: 1.1rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.5rem; letter-spacing: -0.025em; }
         p.subtitle { font-size: 0.85rem; color: var(--text-sub); margin-bottom: 1.5rem; line-height: 1.4; }
         
@@ -105,7 +104,6 @@
             border-bottom: 1px solid #a7f3d0;
         }
 
-        /* Mapa limpio */
         #map { width: 100%; height: 100%; }
     </style>
 

@@ -11,10 +11,10 @@ class Reporte extends Model
 
     protected $table = 'reportes';
 
-    // AQUÍ ESTÁ EL CAMBIO: Agregamos user_id y estado
+
     protected $fillable = [
     'user_id', 
-    'direccion', // <--- AGRÉGALO AQUÍ
+    'direccion',
     'latitud', 
     'longitud', 
     'descripcion', 
@@ -22,7 +22,7 @@ class Reporte extends Model
     'resuelto'
     ];
 
-    // Esta función conecta el reporte con el usuario (para saber quién lo creó)
+
     public function user()
     {
         return $this->belongsTo(User::class);

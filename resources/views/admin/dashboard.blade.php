@@ -17,14 +17,13 @@
             .panel { width: 400px; min-width: 400px; }
         }
 
-        /* Botones */
         .btn { padding: 0.6rem 1rem; border-radius: 6px; font-size: 0.85rem; font-weight: 600; cursor: pointer; border: none; transition: 0.2s; width: 100%; display: block; text-align: center; }
         .btn-stats { background: #111827; color: white; margin-bottom: 1.5rem; }
         .btn-save { background: var(--primary); color: white; margin-top: 0.5rem; }
         .btn-solve { background: white; border: 1px solid var(--border); color: var(--success); font-size: 0.75rem; padding: 0.3rem 0.8rem; border-radius: 20px; width: auto; display: inline-block; }
         .btn-solve:hover { background: var(--success); color: white; border-color: var(--success); }
 
-        /* Tarjetas */
+
         .card-report { background: white; border: 1px solid #e5e7eb; border-radius: 8px; padding: 1rem; margin-bottom: 0.8rem; cursor: pointer; transition: 0.2s; }
         .card-report:hover { border-color: var(--primary); box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
         .card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem; }
@@ -33,10 +32,10 @@
         .card-body { font-size: 0.85rem; color: #374151; margin-bottom: 0.5rem; }
         .card-footer { border-top: 1px solid #f9fafb; padding-top: 0.5rem; text-align: right; }
 
-        /* Inputs */
+
         .input-clean { width: 100%; border: 1px solid #e5e7eb; padding: 0.5rem; border-radius: 4px; font-size: 0.85rem; margin-bottom: 0.5rem; }
         
-        /* Modal */
+
         .modal-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.4); z-index: 9999; backdrop-filter: blur(2px); justify-content: center; align-items: center; }
         .modal-box { background: white; width: 90%; max-width: 600px; border-radius: 12px; padding: 2rem; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
         .stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.5rem 0; }
